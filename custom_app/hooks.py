@@ -1,8 +1,8 @@
 app_name = "custom_app"
-app_title = "custom_app"
-app_publisher = "me"
-app_description = "test"
-app_email = "darjijainik16@gmail.com"
+app_title = "Test"
+app_publisher = "Jainik"
+app_description = "Demo"
+app_email = "darjijainik26@gmail.com"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "custom_app",
 # 		"logo": "/assets/custom_app/logo.png",
-# 		"title": "custom_app",
+# 		"title": "Test",
 # 		"route": "/custom_app",
 # 		"has_permission": "custom_app.api.permission.has_app_permission"
 # 	}
